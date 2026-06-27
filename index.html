@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Yumai Team</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    background: linear-gradient(135deg, #0f0f1a 0%, #1a1a3e 50%, #0d0d2b 100%);
+    color: #e0e0e0;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+  .hero {
+    text-align: center;
+    padding: 80px 24px 60px;
+    max-width: 700px;
+  }
+  .logo {
+    width: 72px; height: 72px;
+    background: linear-gradient(135deg, #6366f1, #8b5cf6);
+    border-radius: 18px;
+    display: inline-flex; align-items: center; justify-content: center;
+    font-size: 36px; font-weight: 700; color: #fff;
+    margin-bottom: 24px;
+    box-shadow: 0 8px 32px rgba(99,102,241,0.3);
+  }
+  h1 {
+    font-size: 42px; font-weight: 700;
+    background: linear-gradient(135deg, #a5b4fc, #c4b5fd);
+    -webkit-background-clip: text; -webkit-text-fill-color: transparent;
+    margin-bottom: 16px;
+  }
+  .subtitle {
+    font-size: 18px; color: #94a3b8;
+    line-height: 1.7;
+  }
+  .projects {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 24px;
+    padding: 0 24px 80px;
+    max-width: 960px;
+    width: 100%;
+  }
+  .card {
+    background: rgba(255,255,255,0.04);
+    border: 1px solid rgba(255,255,255,0.08);
+    border-radius: 16px;
+    padding: 36px 32px;
+    transition: all 0.3s ease;
+    text-decoration: none;
+    color: inherit;
+    display: block;
+  }
+  .card:hover {
+    transform: translateY(-4px);
+    border-color: rgba(99,102,241,0.4);
+    background: rgba(99,102,241,0.08);
+    box-shadow: 0 12px 40px rgba(99,102,241,0.15);
+  }
+  .card-icon {
+    font-size: 40px; margin-bottom: 20px;
+  }
+  .card h3 {
+    font-size: 22px; color: #e2e8f0;
+    margin-bottom: 12px;
+  }
+  .card p {
+    font-size: 15px; color: #94a3b8;
+    line-height: 1.7;
+  }
+  .card .badge {
+    display: inline-block;
+    background: rgba(99,102,241,0.2);
+    color: #a5b4fc;
+    padding: 4px 12px;
+    border-radius: 20px;
+    font-size: 13px;
+    margin-top: 16px;
+  }
+  .footer {
+    padding: 32px 24px;
+    text-align: center;
+    color: #64748b;
+    font-size: 14px;
+  }
+</style>
+</head>
+<body>
+
+<div class="hero">
+  <div class="logo">Y</div>
+  <h1>Yumai Team</h1>
+  <p class="subtitle">打造小而美的效率工具<br>让日常工作更简单、更顺手</p>
+</div>
+
+<div class="projects">
+  <a href="https://yumai-team.github.io/filecube/" class="card">
+    <div class="card-icon">📦</div>
+    <h3>FileCube</h3>
+    <p>新一代 Windows 文件管理器。多标签页、双面板、智能搜索，替代资源管理器的效率之选。</p>
+    <span class="badge">免费下载</span>
+  </a>
+
+  <div class="card" style="cursor:default">
+    <div class="card-icon">🚧</div>
+    <h3>更多工具筹备中</h3>
+    <p>我们正在打磨更多实用工具，敬请期待。</p>
+    <span class="badge">Coming Soon</span>
+  </div>
+</div>
+
+<div class="footer">
+  &copy; 2026 Yumai Team · Built with ❤️
+</div>
+
+</body>
+</html>
